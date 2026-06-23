@@ -1,0 +1,10 @@
+yfinance
+requests
+groq
+python-dotenv
+langgraph
+langchain
+langchain-core
+langchain-groq
+fastapi[standard]
+uvicorn

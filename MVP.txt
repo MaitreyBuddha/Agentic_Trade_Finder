@@ -1,0 +1,60 @@
+USER QUERY
+
+Analyze BEL for a swing trade.
+
+OUTPUT
+
+Company: Bharat Electronics Ltd
+
+Current Price: ₹XXX
+
+Overall Rating:
+Bullish / Neutral / Bearish
+
+------------------------------------------------
+
+1. Fundamental Analysis
+- Revenue growth
+- Profit growth
+- ROE
+- Debt levels
+- Valuation
+
+------------------------------------------------
+
+2. Technical Analysis
+- Trend
+- Moving averages
+- Volume analysis
+- Breakout status
+- Relative strength
+
+------------------------------------------------
+
+3. Earnings Summary
+- Last quarter highlights
+- Guidance
+- Order book
+
+------------------------------------------------
+
+4. Sector Analysis
+- Defence sector outlook
+- Relative performance
+
+------------------------------------------------
+
+5. Risk Factors
+- Technical risks
+- Business risks
+
+------------------------------------------------
+
+6. Trading Thesis
+
+Entry:
+Stop Loss:
+Target:
+Risk Reward:
+Holding Period:
+Confidence:

@@ -1,0 +1,15 @@
+User
+ |
+FastAPI
+ |
+Research Coordinator
+ |
+ +----------------+----------------+----------------+
+ |                |                |                |
+News Agent  Fundamental Agent Technical Agent Risk Agent
+ |                |                |                |
+ +----------- ----+----------- ----+----------- ----+
+ |
+LLM Synthesizer
+ |
+Final Report
